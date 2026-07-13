@@ -1,0 +1,10 @@
+Package: com.tuusuario.coolbooterclone
+Name: CoolBooter Clone
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Utilidad de dual-boot para iOS 32-bit jailbreak, inspirada en CoolBooter. Usa ios-kexec-utils (kloader) para hacer kexec a una segunda instalación de iOS.
+Maintainer: Tu Nombre <tu@correo.com>
+Author: Tu Nombre <tu@correo.com>
+Section: Tweaks
+Depends: firmware (>= 7.0), mobilesubstrate
+Homepage: https://github.com/tuusuario/coolbooter-clone
